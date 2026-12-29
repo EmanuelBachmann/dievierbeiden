@@ -2,11 +2,22 @@
   scroll-margin-top: $scroll-offset;
 
   &-content {
-    margin-top: -70px;
+    margin-top: -15px;
     z-index: 10;
     position: relative;
     display: flex;
     flex-direction: column;
+
+    @include media-breakpoint-down-sm {
+      & > .container-lg {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+    }
+
+    @include media-breakpoint-up-sm {
+      margin-top: -70px;
+    }
 
     h1 {
       padding-top: $md-spacing;

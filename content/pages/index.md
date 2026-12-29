@@ -6,7 +6,7 @@ content_blocks:
     background_image_tablet: /uploads/d4b-tablet.jpg
     background_image_mobile: /uploads/d4b-mobile.jpg
     background_image_alt: DIE VIER BEIDEN
-    anchor: ''
+    anchor: ""
   - _bookshop_name: global/introduction
     title: DIE VIER BEIDEN
     text_top: >-
@@ -26,7 +26,7 @@ content_blocks:
         text: Musiker:innen
       - number: 2023
         text: gegründet
-      - number: 28
+      - number: 39
         text: Auftritte gespielt
     anchor: fakten
   - _bookshop_name: global/members
@@ -75,7 +75,7 @@ content_blocks:
       traditionellere Veranstaltungen.
     background_image: /uploads/kilbi_mobile.jpg
     button_text: Buchen
-    button_link: '#'
+    button_link: "#"
     anchor: boehmisch
   - _bookshop_name: global/dates
     title: Termine
@@ -133,7 +133,7 @@ content_blocks:
       Dein Fest. Unsere Musik. Du planst ein Zeltfest, einen Geburtstag, ein
       Frühschoppen oder eine andere Feier?<br>Ob große Bühne oder kleines Fest –
       wir passen uns an und fühlen uns überall wohl, wo echte Stimmung gefragt
-      ist.<br>Schreib uns einfach und erzähl uns von deinem Event. 
+      ist.<br>Schreib uns einfach und erzähl uns von deinem Event.
     contact_id: dievierbeiden-contact
     anchor: kontakt
     success_message: Danke für Ihre Kontaktanfrage. Wir werden uns bald bei Ihnen melden.
@@ -143,14 +143,14 @@ content_blocks:
         title: Szene Openair
       - image: /uploads/gallery/rohrbach.jpg
         title: Rohrbacher Musighock
-      - image: /uploads/gallery/nueziders_sommerfest.jpg
-        title: Nüziders Sommerfest
-      - image: /uploads/gallery/nenzing_jubilaeum.jpg
-        title: 125 Jahre BMV Nenzing
-      - image: /uploads/gallery/weinfest_batschuns.jpg
-        title: Weinfest Batschuns
+      - image: /uploads/gallery/beats_and_beer.jpg
+        title: Beats&Beer Bludenz
+      - image: /uploads/gallery/musikfest_schwarzach.jpg
+        title: Musikfest Schwarzach
       - image: /uploads/gallery/winterwiesn_schnifis.jpg
         title: Winterwiesn Schnifis
+      - image: /uploads/gallery/nenzing_jubilaeum.jpg
+        title: 125 Jahre BMV Nenzing
     anchor: gallerie
   - _bookshop_name: global/setlist
     title: Setlist

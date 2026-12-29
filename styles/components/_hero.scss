@@ -14,7 +14,6 @@
     background-repeat: no-repeat;
     max-height: calc(100vh - 50px) !important;
     object-fit: cover;
-    aspect-ratio: 555 / 637;
 
     @include media-breakpoint-up-md {
       aspect-ratio: 2360 / 1575;
@@ -24,14 +23,14 @@
 
   .hero-bottom-gradient {
     position: absolute;
-    height: 35%;
+    height: 15%;
     bottom: 0;
     left: 0;
     width: 100%;
     background: linear-gradient(to bottom, transparent 0%, white 100%);
 
-    @include media-breakpoint-up-md {
-      height: 20%;
+    @include media-breakpoint-down-sm {
+      display: none;
     }
   }
 
