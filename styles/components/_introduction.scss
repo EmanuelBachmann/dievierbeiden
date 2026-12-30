@@ -24,6 +24,10 @@
       padding-bottom: $md-spacing;
       border-radius: $base-border-radius;
       background-color: white;
+
+      @include media-breakpoint-down-sm {
+        box-shadow: 0 -4px 10px -4px rgba(0, 0, 0, 0.12);
+      }
     }
 
     .introduction-grid {
