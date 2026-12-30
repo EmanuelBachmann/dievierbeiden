@@ -85,44 +85,26 @@ content_blocks:
       über bekannte und neue Gesichter.
     icon: /uploads/d4b_logo_quadrat_gold_transparent_icon.png
     dates:
-      - title: Frühschoppen KSK Klaus
-        date: 10 MAI | ab 13:00 Uhr
-        location: Klaus
-        is_bohemian: true
-      - title: 170 Jahre Bürgermusik Schwarzach
-        date: 6 JUN | ab 20:00 Uhr
-        location: Schwarzach Dorfplatz
+      - title: Faschingsball BMG Götzis
+        date: 6 FEB | ab 20:00
+        location: Götzis
         is_bohemian: false
-      - title: Waldfest Tisis
-        date: 27 JUN | ab 20:00 Uhr
+      - title: Bezirkswertungsspiele Feldkirch
+        date: 15 MAI | ab 21:00 Uhr
+        location: Frastanz
+        is_bohemian: false
+      - title: Altastädter Dorffest
+        date: 19 JUN | ab 20:00 Uhr
         location: Tisis Alte Säge
         is_bohemian: false
-        link: https://www.hm-tito.at/veranstaltung/waldfest/
-      - title: 140 Jahre Schützenmusikverein Koblach
-        date: 11 JUL | ab 21:00 Uhr
-        location: Koblach
-        is_bohemian: false
-      - title: Frühschoppen Gargellen
-        date: 19 JUL | ab 11:00 Uhr
-        location: Sonnenterasse des Schafberg Hüsli
+      - title: Weinfest Batschuns
+        date: 14 AUG | ab 17:00 Uhr
+        location: Batschuns
         is_bohemian: true
-      - title: Sommerfest Fraxern
-        date: 8 AUG | ab 19:00 Uhr
-        location: Jugenbühne Fraxern
+      - title: Kilbi Rankweil
+        date: 4 SEP | ab 20:00 Uhr
+        location: Rankweil
         is_bohemian: false
-      - title: Beats and Beer Bludenz
-        date: 20 AUG | ab 18:00 Uhr
-        location: Bludenz, Rathausgasse
-        link: https://www.bludenz-events.at/events/beats-beer-live-mit-dabado-copy/
-        is_bohemian: false
-      - title: Bärger Weinnacht
-        date: 22 AUG | ab 21:00 Uhr
-        location: Bartholomäberg
-        is_bohemian: false
-      - title: Fahrzeugsegnung Feuerwehr Tosters
-        date: 18 Okt | ab 11:00 Uhr
-        location: Feldkirch, Tosters
-        is_bohemian: true
     anchor: termine
   - _bookshop_name: global/socialmedia
     title: Folgst du uns schon?
